@@ -1,0 +1,26 @@
+.chartCard {
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  height: 100%;
+  min-height: 400px;         /* 🆕 Taller card */
+  padding: 24px;             /* 🆕 More padding inside */
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  min-width: 700px;
+  min-height: 100%;
+}
+
+.chartTitle {
+  font-weight: 600;
+  font-size: 20px;
+  margin-bottom: 24px;
+  text-align: center;        /* 🆕 Center the title */
+}
+
+.chartContainer {
+  height: 300px;
+  width: 100%;
+}
