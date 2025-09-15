@@ -1,0 +1,52 @@
+.container {
+  width: 100%;
+  padding: 20px;
+  background-color: #f5f5f5;
+}
+
+/* Form box styling */
+.form-box {
+  padding: 16px;
+  background-color: #ffffff;
+  border-radius: 8px;
+  height: 100%;
+}
+
+/* Headings */
+.heading {
+  background-color: #e0e0e0;
+  padding: 10px;
+  border-radius: 4px;
+  text-align: center;
+  font-weight: bold;
+  margin-bottom: 16px;
+}
+
+/* Labels container: vertically centered */
+.labels-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* Vertically center */
+  align-items: center;     /* Horizontally center */
+  height: 100%;
+}
+
+/* Labels themselves: evenly spaced */
+.labels {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  text-align: center;
+  font-weight: 500;
+}
+
+/* Field spacing */
+.field {
+  margin-bottom: 14px;
+}
+
+/* Button beside random number textfield */
+.generate-btn {
+  margin-left: 8px;
+  white-space: nowrap;
+}

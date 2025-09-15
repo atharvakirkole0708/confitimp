@@ -13,9 +13,9 @@ const StackedBarChart = ({ title }) => {
   useEffect(() => {
     axios.get("/chart/daily-company-requests")
       .then((res) => {
-        // 🧠 Convert to Recharts format
+        // 🧠 Convert backend data to chart format with label adjustment
         const formatted = res.data.map(item => ({
-          date: item.date,
+          date: item.date === "2024-01-01" ? "2024 Summary" : item.date,
           hella: item.hellaCount,
           fce: item.fceCount
         }));

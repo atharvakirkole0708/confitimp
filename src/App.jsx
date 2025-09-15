@@ -3,26 +3,19 @@ import { CssBaseline, Box, Grid, Typography } from "@mui/material";
 import Sidebar from "./components/Sidebar";
 import Topbar from "./components/Topbar";
 import CompanyRequestsChart from "./charts/StackedBarChart"; // ✅ Updated import
+import { Router, Routes ,Route} from "react-router-dom";
+import CreateProject from "./pages/CreateProject";
+import Seperate from "./pages/Seperate";
 
 function App() {
   return (
-    <Box sx={{ display: "flex" }}>
-      <CssBaseline />
-      <Sidebar />
-      <Box component="main" sx={{ flexGrow: 1, p: 3 }}>
-        <Topbar />
-        <Typography variant="h4" gutterBottom>
-          DASHBOARD
-        </Typography>
 
-<Grid container spacing={3} justifyContent="center">
-  <Grid item xs={12} md={10} lg={8} xl={6}>
-    <CompanyRequestsChart title="Daily Requests Per Company" />
-  </Grid>
-</Grid>
+      <Routes>
+        {/* ✅ Wrap the component in JSX */}
+        <Route path="/page" element={<CreateProject/>} />
+        <Route path="/seperate" element={<Seperate/>} />
+      </Routes>
 
-      </Box>
-    </Box>
   );
 }
 
